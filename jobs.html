@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs | Hot Beans Web</title>
+    <link rel="stylesheet" href="jobs.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav">
+            <h1 class="logo">Hot Beans Web</h1>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="jobs.html" class="active">Jobs</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>Join The Hot Beans Web Team</h2>
+
+            <p>
+                We are looking for enthusiastic and talented developers who are
+                passionate about creating modern, responsive and sustainable
+                websites. Explore our latest opportunities below.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Search Section -->
+
+    <section class="search-section">
+
+        <div class="container search-box">
+
+            <input type="text" placeholder="Search vacancies...">
+
+            <select>
+                <option>All Positions</option>
+                <option>Junior Developer</option>
+                <option>Front-End Developer</option>
+                <option>Full Stack Developer</option>
+            </select>
+
+        </div>
+
+    </section>
+
+    <!-- Jobs Section -->
+
+    <section class="jobs-section">
+
+        <div class="container">
+
+            <h3>Current Vacancies</h3>
+
+            <div class="jobs-grid">
+
+                <div class="job-card">
+
+                    <span class="job-type">Full Time</span>
+
+                    <h4>Junior Web Developer</h4>
+
+                    <p class="salary">£24,000 - £28,000</p>
+
+                    <p>
+                        Work alongside experienced developers creating responsive
+                        websites and learning industry-standard technologies.
+                    </p>
+
+                    <a href="apply.html" class="job-btn">Apply Now</a>
+
+                </div>
+
+                <div class="job-card">
+
+                    <span class="job-type">Full Time</span>
+
+                    <h4>Front-End Developer</h4>
+
+                    <p class="salary">£30,000 - £36,000</p>
+
+                    <p>
+                        Develop engaging user interfaces and help improve website
+                        performance across desktop and mobile devices.
+                    </p>
+
+                    <a href="apply.html" class="job-btn">Apply Now</a>
+
+                </div>
+
+                <div class="job-card">
+
+                    <span class="job-type">Full Time</span>
+
+                    <h4>Full Stack Developer</h4>
+
+                    <p class="salary">£38,000 - £45,000</p>
+
+                    <p>
+                        Build complete web applications using both front-end and
+                        back-end technologies in a collaborative environment.
+                    </p>
+
+                    <a href="apply.html" class="job-btn">Apply Now</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Benefits Section -->
+
+    <section class="benefits">
+
+        <div class="container">
+
+            <h3>Why Work With Us?</h3>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+                    <h4>Career Development</h4>
+                    <p>
+                        Continuous training opportunities and support from
+                        experienced professionals.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <h4>Modern Technology</h4>
+                    <p>
+                        Work with the latest web development tools and
+                        technologies.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <h4>Friendly Team</h4>
+                    <p>
+                        Join a supportive environment where learning and
+                        collaboration are encouraged.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <div class="container">
+
+            <h3>Ready To Start Your Career?</h3>
+
+            <p>
+                Submit your application today and become part of the next
+                generation of web developers.
+            </p>
+
+            <a href="apply.html" class="cta-btn">
+                Apply Today
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Hot Beans Web. All rights reserved.</p>
+        </div>
+    </footer>
+    <style>
+      /* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d9d9d9;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    background-color: #0A192F;
+    padding: 25px 0;
+}
+
+.nav {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #64FFDA;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            rgba(10,25,47,0.75),
+            rgba(10,25,47,0.75)
+        ),
+        url("workplace.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    max-width: 900px;
+}
+
+.hero-content h2 {
+    font-size: 4.5rem;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+}
+
+/* =========================
+   SEARCH SECTION
+========================= */
+
+.search-section {
+    padding: 50px 0;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.search-box input,
+.search-box select {
+    padding: 16px;
+    width: 320px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/* =========================
+   JOBS
+========================= */
+
+.jobs-section {
+    padding: 70px 0;
+}
+
+.jobs-section h3 {
+    text-align: center;
+    color: #0A192F;
+    font-size: 3rem;
+    margin-bottom: 50px;
+}
+
+.jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.job-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: translateY(-8px);
+}
+
+.job-type {
+    background: #64FFDA;
+    color: #0A192F;
+
+    padding: 8px 15px;
+    border-radius: 20px;
+
+    font-weight: bold;
+}
+
+.job-card h4 {
+    margin: 20px 0 10px;
+    color: #0A192F;
+    font-size: 1.7rem;
+}
+
+.salary {
+    color: #0077cc;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.job-card p {
+    font-size: 1.05rem;
+}
+
+.job-btn {
+    display: inline-block;
+
+    margin-top: 20px;
+    padding: 14px 25px;
+
+    background: #64FFDA;
+    color: #0A192F;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 8px;
+}
+
+.job-btn:hover {
+    background: #0A192F;
+    color: white;
+}
+
+/* =========================
+   BENEFITS
+========================= */
+
+.benefits {
+    background: white;
+    padding: 80px 0;
+}
+
+.benefits h3 {
+    text-align: center;
+    color: #0A192F;
+    font-size: 3rem;
+    margin-bottom: 50px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.benefit-card {
+    text-align: center;
+    padding: 30px;
+}
+
+.benefit-card h4 {
+    color: #0A192F;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta {
+    background: #0A192F;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta h3 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.cta-btn {
+    display: inline-block;
+
+    padding: 15px 35px;
+
+    background: #64FFDA;
+    color: #0A192F;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 8px;
+}
+
+.cta-btn:hover {
+    background: white;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #0A192F;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    border-top: 3px solid #64FFDA;
+}
+
+footer .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 2.8rem;
+    }
+
+    .jobs-grid,
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+    </style>
+
+</body>
+</html>

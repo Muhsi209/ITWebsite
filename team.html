@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team | Hot Beans Web</title>
+    <link rel="stylesheet" href="team.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav">
+
+            <h1 class="logo">Hot Beans Web</h1>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="team.html" class="active">Team</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>Meet Our Team</h2>
+
+            <p>
+                Our talented team of developers and designers work together
+                to create professional websites and digital solutions for
+                businesses across a range of industries.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+
+        <div class="container">
+
+            <h3>Our Development Team</h3>
+
+            <div class="team-grid">
+
+                <!-- Team Member 1 -->
+                <div class="team-card">
+
+                    <img src="B.jpeg" alt="Alex Carter">
+
+                    <h4>Alex Carter</h4>
+
+                    <p class="role">Front-End Developer</p>
+
+                    <p>
+                        Alex specialises in HTML, CSS and JavaScript,
+                        creating responsive websites that provide
+                        engaging and user-friendly experiences.
+                    </p>
+
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card">
+
+                    <img src="C.jpeg" alt="Jordan Smith">
+
+                    <h4>Jordan Smith</h4>
+
+                    <p class="role">Back-End Developer</p>
+
+                    <p>
+                        Jordan develops secure databases and server-side
+                        systems that support reliable and efficient web
+                        applications.
+                    </p>
+
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card">
+
+                    <img src="D.jpeg" alt="Sam Patel">
+
+                    <h4>Sam Patel</h4>
+
+                    <p class="role">UX/UI Designer</p>
+
+                    <p>
+                        Sam creates modern and accessible user interfaces,
+                        ensuring every website is attractive and easy to use.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Team Information -->
+    <section class="team-info">
+
+        <div class="container">
+
+            <h3>Working Together</h3>
+
+            <p>
+                At Hot Beans Web we believe teamwork is the key to success.
+                Our developers and designers collaborate closely on every
+                project, combining creativity and technical expertise to
+                deliver high-quality websites that help businesses grow online.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="container">
+            <p>&copy; 2026 Hot Beans Web. All rights reserved.</p>
+        </div>
+
+    </footer>
+    <style>
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d9d9d9;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    background-color: #0A192F;
+    padding: 25px 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #64FFDA;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 600px;
+
+    background:
+    linear-gradient(
+        rgba(10,25,47,0.75),
+        rgba(10,25,47,0.75)
+    ),
+    url("workplace.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    max-width: 900px;
+}
+
+.hero-content h2 {
+    font-size: 4.5rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+}
+
+/* =========================
+   TEAM SECTION
+========================= */
+
+.team-section {
+    padding: 80px 0;
+}
+
+.team-section h3 {
+    text-align: center;
+    color: #0A192F;
+    font-size: 3rem;
+    margin-bottom: 50px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.team-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+}
+
+.team-card img {
+    width: 220px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid #64FFDA;
+
+    margin-bottom: 20px;
+}
+
+.team-card h4 {
+    color: #0A192F;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.role {
+    color: #64FFDA;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   TEAM INFO
+========================= */
+
+.team-info {
+    background: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.team-info h3 {
+    color: #0A192F;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.team-info p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 1.15rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #0A192F;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    border-top: 3px solid #64FFDA;
+}
+
+footer .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-card img {
+        width: 180px;
+        height: 180px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 3rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+}
+
+    </style>
+
+</body>
+</html>
